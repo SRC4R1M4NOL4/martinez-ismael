@@ -27,11 +27,10 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function validar() {
-    // validaciones simples con mensajes y enfoque
     if (!nombre.value.trim()) { alert('Ingrese el nombre'); nombre.focus(); return false; }
     if (!apellido.value.trim()) { alert('Ingrese el apellido'); apellido.focus(); return false; }
     if (!email.value.trim()) { alert('Ingrese el email'); email.focus(); return false; }
-    // usar validación nativa del input email
+
     if (!email.checkValidity()) { alert('Email inválido'); email.focus(); return false; }
     if (!edad.value) { alert('Ingrese la edad'); edad.focus(); return false; }
     var e = Number(edad.value);
@@ -41,7 +40,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function dibujarTabla() {
-    // limpiar tabla
+    
     lista.innerHTML = '';
 
     if (estudiantes.length === 0) {
@@ -92,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // limpiar con botón
   botonLimpiar.addEventListener('click', function (ev) {
-    ev.preventDefault(); // evitar comportamiento por si acaso
+    ev.preventDefault(); 
     limpiarFormulario();
   });
 
