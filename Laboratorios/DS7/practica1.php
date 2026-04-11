@@ -1,7 +1,7 @@
 <?php
 
 // convercion de celsius a fahrenheit
-$celcius = rand(0,900)
+$celcius = rand(0,900);
 echo "La temperatura en celcius es:  ",  $celcius,"°C. <br>";
 
 $temperatura = ($celcius * 1.8)+ 32; 
@@ -12,6 +12,7 @@ if ($temperatura < 50) {
 } else ($temperatura > 86) {
     echo "La temperatura es caliente.", $temperatura,"grados farenheit.";
 }
+
 
 
 ?>
