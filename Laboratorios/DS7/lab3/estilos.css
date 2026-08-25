@@ -1,0 +1,299 @@
+
+
+/* Estilos para Laboratorio #3 - Formularios Unificados */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 600px;
+    width: 100%;
+    margin: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #333;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.header p {
+    color: #666;
+    margin: 5px 0 0 0;
+    font-size: 1.1em;
+}
+
+.menu-principal {
+    text-align: center;
+}
+
+.menu-principal h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.menu-opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-button {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: background 0.3s ease;
+    text-align: center;
+}
+
+.menu-button:hover {
+    background: #5a6fd8;
+}
+
+.link-back {
+    display: inline-block;
+    color: #667eea;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.link-back:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #5a6fd8;
+}
+
+button[type="reset"] {
+    background: #6c757d;
+}
+
+button[type="reset"]:hover {
+    background: #5a6268;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.resultado {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.resultado h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.resultado-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.resultado-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.resultado-item strong {
+    color: #333;
+}
+
+.resultado-item span {
+    color: #666;
+    font-weight: 500;
+}
+
+.info-servidor {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.info-servidor h4 {
+    margin-top: 0;
+    color: #333;
+}
+
+.info-servidor p {
+    margin: 5px 0;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    color: #666;
+    word-break: break-all;
+}
+
+.resultado h3 {
+    color: #333;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.resultado-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.resultado-item:last-child {
+    border-bottom: none;
+}
+
+.resultado-item strong {
+    color: #333;
+}
+
+.info-servidor {
+    background-color: #f0f0f0;
+    padding: 12px;
+    border-radius: 3px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.info-servidor h4 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.info-servidor p {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.info-servidor code {
+    background: white;
+    padding: 2px 4px;
+    border-radius: 2px;
+    color: #d63384;
+}
+
+h2 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* Clasificación de IMC */
+.imc-clasificacion {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #e8f4f8;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.imc-clasificacion h4 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.imc-clasificacion p {
+    margin-bottom: 5px;
+}
