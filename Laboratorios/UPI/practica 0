@@ -1,0 +1,57 @@
+# 1. Forma básica
+print("Hola mundo")
+
+# 2. Con comillas simples
+print('Hola mundo')
+print()
+# 3. Usando una variable
+mensaje = "Hola mundo"
+print(mensaje)
+
+# 4. Con f-string
+print(f"{'Hola mundo'}")
+
+# 5. Con format()
+print("{}".format("Hola mundo"))
+
+# 6. Con concatenación
+print("Hola " + "mundo")
+
+# 7. Con varios argumentos
+print("Hola", "mundo")
+
+# 8. Con separador personalizado
+print("Hola", "mundo", sep="")
+
+# 9. Sin salto de línea
+print("Hola mundo", end="")
+
+# 10. Usando sys.stdout
+import sys
+sys.stdout.write("Hola mundo\n")
+
+# 11. Dentro de una función
+def saludar():
+    print("Hola mundo")
+
+saludar()
+saludar()
+saludar()
+
+# 12. Con lambda
+(lambda: print("Hola mundo"))()
+
+# 13. Usando una clase
+class Saludo:
+    def mostrar(self):
+        print("Hola mundo")
+
+Saludo().mostrar()
+
+# 14. Con un bucle
+int i = 2+1
+for _ in range(i):
+    print("Hola mundo")
+
+# 15. Ejecutando código como texto
+exec('print("Hola mundo")')
