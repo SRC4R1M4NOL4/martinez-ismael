@@ -49,8 +49,8 @@ class Saludo:
 Saludo().mostrar()
 
 # 14. Con un bucle
-int i = 2+1
-for _ in range(i):
+
+for _ in range(1):
     print("Hola mundo")
 
 # 15. Ejecutando código como texto
