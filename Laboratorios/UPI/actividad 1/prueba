@@ -1,0 +1,31 @@
+import sqlite3
+
+miConexion=sqlite3.connect("PruebaDB")
+
+miCursor = miConexion.cursor()
+
+miCursor.execute("""
+        CREATE TABLE VEHICULOS (
+            MATRICULA VARCHAR(10) PRIMARY KEY,
+            MODELO VARCHAR(15),
+            PRECIO INTEGER,
+            COLOR VARCHAR(15)
+
+        )
+""")
+
+CargarDatos = [
+    ("40LL20","MERCEDES","10000","NEGRO"),
+    ("1212L0","TOYOTA","2000","ROJO"),
+    ("9090AE","SUSUKI","1500","GRIS"),
+    ("23568P","CHANGAN","1700","BLANCO"),
+    ("333356","BMW","1800","ROJO")
+
+]
+
+miCursor.executemany("INSERT INTO VEHICULOS VALUES (?,?,?,?)", CargarDatos)
+
+miConexion.commit()
+
+miConexion.close()
+
